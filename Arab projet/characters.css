@@ -1,0 +1,109 @@
+:root{--paper:#eadcbc;--ink:#3b2412;--brown:#7a4a1d;--gold:#b8892f}
+*{box-sizing:border-box}
+html{min-height:100%}
+body{
+  margin:0;
+  min-height:100vh;
+  padding:20px 14px 60px;
+  background:
+    radial-gradient(ellipse at center,#f3e8cc,var(--paper) 65%,#cdb98d),
+    repeating-linear-gradient(45deg,#0000 0 6px,#8a6a3010 6px 7px);
+  background-attachment:fixed;
+  color:var(--ink);
+  font-family:"Amiri","Traditional Arabic",serif;
+  font-size:19px;
+  line-height:2;
+  text-align:center;
+  .titre{
+  position:relative;
+  max-width:620px;
+  margin:30px auto;
+  padding:28px 18px 22px;
+  background:linear-gradient(#f8efd8,#e6d3a6);
+  border:3px double var(--brown);
+  outline:1px solid var(--gold);
+  outline-offset:6px;
+  border-radius:14px;
+  box-shadow:0 8px 20px #3b241244, inset 0 0 40px #8a5a1c33;
+}
+.titre::before,.titre::after{
+  content:"❦";
+  position:absolute;
+  top:6px;
+  color:var(--gold);
+  font-size:1.4em;
+}
+.titre::before{right:12px}
+.titre::after{left:12px;transform:scaleX(-1)}
+.titre h2{
+  margin:0;
+  font-size:2em;
+  color:var(--brown);
+  text-shadow:1px 1px 0 #fff9, 2px 2px 3px #3b241244;
+  letter-spacing:1px;
+}
+.titre p{margin:6px 0 4px;font-size:.95em}
+.orn-line{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:var(--gold);
+  font-size:1.3em;
+}
+.orn-line::before,.orn-line::after{
+  content:"";
+  flex:1;
+  height:2px;
+  background:linear-gradient(90deg,#0000,var(--gold),#0000);
+}
+root{--paper:#eadcbc;--ink:#3b2412;--brown:#7a4a1d;--gold:#b8892f}
+*{box-sizing:border-box}
+html{min-height:100%;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;padding:20px 14px 60px;overflow-x:hidden;background:radial-gradient(ellipse at center,#f3e8cc,var(--paper) 65%,#cdb98d),repeating-linear-gradient(45deg,#0000 0 6px,#8a6a3010 6px 7px);background-attachment:fixed;color:var(--ink);font-family:"Amiri","Traditional Arabic",serif;font-size:19px;line-height:2;text-align:center}
+img{max-width:100%}
+.wrap{max-width:900px;margin:0 auto}
+.back{display:inline-block;color:var(--brown);text-decoration:none;font-weight:700}
+
+/* العنوان */
+.titre{position:relative;max-width:620px;margin:22px auto 34px;padding:28px 16px 20px;background:linear-gradient(#f8efd8,#e6d3a6);border:3px double var(--brown);outline:1px solid var(--gold);outline-offset:5px;border-radius:14px;box-shadow:0 8px 20px #3b241244,inset 0 0 40px #8a5a1c33}
+.titre::before,.titre::after{content:"❦";position:absolute;top:6px;color:var(--gold);font-size:1.4em}
+.titre::before{right:12px}.titre::after{left:12px;transform:scaleX(-1)}
+.titre h2{margin:0;font-size:clamp(1.4em,6.5vw,2em);color:var(--brown);text-shadow:1px 1px 0 #fff9,2px 2px 3px #3b241244}
+.titre p{margin:6px 0 4px;font-size:.95em}
+.orn-line{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:1.3em}
+.orn-line::before,.orn-line::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,#0000,var(--gold),#0000)}
+
+/* بطاقات الشخصيات */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px;max-width:900px;margin:0 auto}
+.pcard{display:flex;flex-direction:column;min-width:0;text-decoration:none;color:var(--ink);background:linear-gradient(#f8efd8,#e6d3a6);border:3px double var(--brown);border-radius:16px;padding:14px;box-shadow:0 6px 16px #3b241244;transition:transform .3s}
+.pcard:hover,.pcard:active{transform:translateY(-6px)}
+.sci{margin:0 0 10px;color:var(--brown);font-size:1.4em;line-height:1.6}
+.sci::before{content:"✦ "}.sci::after{content:" ✦"}
+.photo{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;border:3px solid var(--gold);background:#d8c294}
+.name{margin-top:8px;font-weight:700;font-size:1.1em}
+.go{color:var(--brown);font-size:.9em}
+
+.btn{display:inline-block;cursor:pointer;text-decoration:none;background:linear-gradient(#8a5a2b,#4f2e12);color:#f6ecd4;padding:.4em 1.6em;border-radius:6px;border:2px solid var(--gold);font-weight:700;box-shadow:0 4px 14px #3b241255;transition:transform .25s}
+.btn:hover,.btn:active{transform:translateY(-3px)}
+.photo{object-position:50% 15%}
+.sheet{max-width:760px;margin:16px auto;text-align:right}
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center}
+.avatar{width:min(220px,60vw);aspect-ratio:1;border-radius:50%;object-fit:cover;object-position:50% 15%;border:4px double var(--brown);outline:2px solid var(--gold);outline-offset:5px;box-shadow:0 8px 22px #3b241266;margin-top:10px}
+.hero h1{margin:16px 0 0;color:var(--brown);font-size:clamp(1.6em,7vw,2.3em)}
+.field{background:linear-gradient(#8a5a2b,#4f2e12);color:#f6ecd4;padding:0 18px;border-radius:30px;border:2px solid var(--gold)}
+.tab-in{position:fixed;top:0;left:0;opacity:0;pointer-events:none}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0 12px}
+.tabs label{cursor:pointer;padding:0 14px;border:2px solid var(--brown);border-radius:30px;background:#f8efd8;font-weight:700;transition:.25s}
+.tabs label:hover{transform:translateY(-3px);background:#fff3cf}
+#t1:checked ~ .tabs [for=t1],#t2:checked ~ .tabs [for=t2],#t3:checked ~ .tabs [for=t3],#t4:checked ~ .tabs [for=t4]{background:var(--brown);color:#f6ecd4}
+.panel{display:none;background:#f8efd899;border:2px solid var(--brown);border-radius:14px;padding:14px 16px;animation:up .5s}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+#t1:checked ~ .p1,#t2:checked ~ .p2,#t3:checked ~ .p3,#t4:checked ~ .p4{display:block}
+.panel p{margin:0 0 8px}.panel ul{margin:0;padding-right:20px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:10px}
+.facts div{background:#eadcbc;border:1px solid var(--gold);border-radius:10px;padding:2px 10px;line-height:1.7}
+.facts span{display:block;color:var(--brown);font-size:.8em}
+.poem{text-align:center}.poem p{transition:.3s}.poem p:hover{color:var(--gold);transform:scale(1.04)}
+details{margin:10px 0;border:1px solid var(--gold);border-radius:10px;background:#f2e5c4;padding:2px 14px}
+summary{cursor:pointer;font-weight:700;color:var(--brown)}
+}

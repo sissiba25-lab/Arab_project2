@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>العصر العباسي مشروع تلاميذ ثانية ثانوي شعبة رياضيات</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="download (4).jpg" type="image/x-icon " rel="icon">
+    <link rel="stylesheet" href="bab.css">
+<style>
+:root{--paper:#eadcbc;--ink:#3b2412;--brown:#7a4a1d;--gold:#b8892f}
+*{box-sizing:border-box}
+body{margin:0;padding:20px 14px 60px;background:radial-gradient(ellipse at center,#f3e8cc,var(--paper) 65%,#cdb98d),repeating-linear-gradient(45deg,#0000 0 6px,#8a6a3010 6px 7px);color:var(--ink);font-family:"Amiri","Traditional Arabic",serif;font-size:19px;line-height:2;text-align:center}
+input{position:fixed;top:0;left:0;opacity:0;pointer-events:none}
+main{max-width:860px;margin:auto;border:3px double var(--brown);outline:1px solid var(--gold);outline-offset:6px;padding:26px 18px;background:#f6ecd433;box-shadow:inset 0 0 60px #8a5a1c33}
+h1,h2{color:var(--brown);margin:0;text-shadow:1px 1px 0 #fff8}
+h1{font-size:2.2em}
+.orn{color:var(--gold);letter-spacing:10px;font-size:1.2em}
+.btn{display:inline-block;cursor:pointer;text-decoration:none;background:linear-gradient(#8a5a2b,#4f2e12);color:#f6ecd4;padding:.5em 1.8em;border-radius:6px;border:2px solid var(--gold);font-weight:700;font-size:1.1em;box-shadow:0 4px 14px #3b241255;animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 26px #b8892faa}}
+.intro{text-align:right;margin:22px 0 10px}
+.intro h2{text-align:center;margin-bottom:6px}
+.intro p{margin:0 0 12px;text-indent:1.5em}
+.intro p:first-of-type::first-letter{font-size:2.4em;color:var(--brown);float:right;line-height:1;padding-left:8px}
+.arch{width:290px;margin:40px auto 0;padding:20px 20px 0;border-radius:160px 160px 0 0;background:repeating-linear-gradient(0deg,#0000 0 38px,#7a623866 38px 40px),linear-gradient(90deg,#c9b283,#e2d0a2 50%,#c9b283);box-shadow:0 18px 30px #3b241266,inset 0 0 0 3px #8f7440}
+.door{height:390px;position:relative;perspective:1200px;border-radius:140px 140px 0 0;overflow:hidden;background:radial-gradient(ellipse at 50% 100%,#fff0b8,#e0a840 45%,#4a2a0c);box-shadow:inset 0 0 25px #000c}
+.door i{position:absolute;top:0;bottom:0;width:50%;transition:transform 1.8s cubic-bezier(.5,0,.2,1);background:linear-gradient(#0000 12%,#1c1a18 12% 16%,#0000 16% 84%,#1c1a18 84% 88%,#0000 88%),repeating-linear-gradient(90deg,#7a4a22 0 14px,#5f3717 14px 15px,#85532a 15px 30px,#4f2e12 30px 31px);box-shadow:inset 0 0 30px #000a,inset 0 0 0 2px #2b1a0c}
+.door .l{right:0;transform-origin:right}
+.door .r{left:0;transform-origin:left}
+.door i::before{content:"";position:absolute;inset:22% 16%;border:4px solid;border-color:#a8763f #3d220c #3d220c #a8763f;background:#0003;box-shadow:inset 0 0 14px #000a,2px 3px 6px #0008}
+.door i::after{content:"";position:absolute;top:52%;width:34px;height:34px;border:5px solid #c9a24a;border-radius:50%;box-shadow:0 3px 5px #000b,inset 0 1px 3px #000a}
+.l::after{left:8px}.r::after{right:8px}
+.step{width:340px;height:14px;margin:0 auto;background:linear-gradient(#b9a273,#8a7449);box-shadow:0 6px 10px #3b241255}
+.s2{width:390px;height:16px;margin-bottom:30px}
+#enter:checked ~ main .l{transform:rotateY(-105deg)}
+#enter:checked ~ main .r{transform:rotateY(105deg)}
+.act{display:grid;place-items:center;margin-bottom:6px}
+.act .btn{grid-area:1/1}
+.open{transition:opacity .6s}
+#enter:checked ~ main .open{opacity:0;visibility:hidden}
+.next{visibility:hidden}
+#enter:checked ~ main .next{visibility:visible;animation:show 1s 2s both}
+.arch{position:relative}
+.hit,.go{position:absolute;inset:0;z-index:5;cursor:pointer}
+.go{pointer-events:none}
+#enter:checked ~ main .hit{display:none}
+#enter:checked ~ main .go{animation:on 0s 1.8s forwards}
+@keyframes on{to{pointer-events:auto}}
+@keyframes show{from{opacity:0;transform:translateY(20px)}}
+.team{margin-top:46px}
+.team h2{margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.card{position:relative;padding:22px 10px 16px;background:linear-gradient(#f8efd8,#e6d3a6);border:2px solid var(--brown);border-radius:90px 90px 10px 10px;box-shadow:0 6px 16px #3b241244;transition:transform .4s}
+.card:hover{transform:translateY(-8px) rotate(-1.5deg)}
+.card::before{content:"✦";display:block;color:var(--gold);font-size:1.5em;line-height:1}
+.card small{display:block;color:var(--brown);font-size:.8em}
+.card b{font-size:1.15em}
+.foot{margin-top:26px;color:var(--brown)}
+</style>
+</head>
+<body>
+<input type="checkbox" id="enter">
+
+<main>
+  <div class="orn">❖ ❖ ❖</div>
+  <h1>رحلة إلى بغداد العباسية</h1>
+
+  <section class="intro">
+    <h2>مقدمة عن العصر العباسي</h2>
+    <p>قامت الدولة العباسية سنة ١٣٢هـ (٧٥٠م) واستمرت إلى سنة ٦٥٦هـ (١٢٥٨م). اتخذ الخليفة أبو جعفر المنصور بغداد عاصمة لها سنة ١٤٥هـ، فصارت مركز العالم علمًا وتجارةً وحضارة. ازدهرت فيها الترجمة عن اليونانية والفارسية والهندية، وقام بيت الحكمة، وتقدمت علوم الفلك والرياضيات والطب والفيزياء.</p>
+    <p>وللأدب مع هذا العصر علاقة وثيقة، فقد كان مرآةً لحياته. اختلطت العرب بالفرس والروم والهنود فاتسعت المعاني والأخيلة، وكان الخلفاء والوزراء يرعون الشعراء ويعقدون مجالس الأدب والمناظرة. فظهر شعراء كبشار وأبي نواس وأبي تمام والمتنبي، وبرع كتّاب في النثر كالجاحظ وابن المقفع، وظهرت المقامات. وهكذا جمع العصر بين العلم والأدب: العالم يرصد النجوم، والشاعر يغنّي لها.</p>
+  </section>
+
+  <div class="orn">❖ ❖ ❖</div>
+  <div class="arch"><div class="door"><i class="l"></i><i class="r"></i></div><label for="enter" class="hit"></label><a href="page2.html" class="go"></a></div><div class="step"></div><div class="step s2"></div>
+  <div class="act">
+    <label for="enter" class="btn open">افتح الباب وابدأ الرحلة</label>
+    <a href="characters.html" class="btn next">ادخل إلى القاعة ←</a>
+  </div>
+
+  <section class="team">
+    <h2>أعضاء الفوج</h2>
+    <div class="grid">
+      <div class="card"><small>الرحّالة الأولى</small><b>بوهيدل سيرين</b></div>
+      <div class="card"><small>الرحّالة الثانية</small><b>صابر سندس</b></div>
+      <div class="card"><small>الرحّالة الثالثة</small><b>بلقايد أناييس</b></div>
+      <div class="card"><small>الرحّالة الرابعة</small><b>آلاء بن تواتي</b></div>
+    </div>
+    <p class="foot">❖ بسم الله نبدأ الرحلة ❖</p>
+  </section>
+</main>
+</body>
+</html>
